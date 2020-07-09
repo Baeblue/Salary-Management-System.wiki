@@ -49,10 +49,11 @@
 2. The method used to get the salary list - Server
   
         @PostMapping("/list")
-        public List<Salary> findAll(@RequestBody SelectedDate selectedDate) {
+        public List<Salary> findAll(@RequestBody SelectedDate selectedDate) {   // 검색하기 위해 입력한 년/월을 받아 옴
             System.out.println("Get a List...");
     
             List<Salary> list = repository.findAll().stream()
+                    // 입력 받은 년/월과 Date가 일치하는 목록만 filtering 
                     .filter(a -> a.filterDate().equals(selectedDate.getYear() + "-" + selectedDate.getMonth()))
                     .collect(Collectors.toList());
     
