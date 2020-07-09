@@ -3,12 +3,12 @@
 ## Design Concept  
 1. Home -> '계산하러 가기' 버튼 클릭 시 메뉴 화면으로 이동 / 기능 소개
 
-(홈 화면)  
+![home](https://user-images.githubusercontent.com/44233657/87009343-ff2a3980-c1ff-11ea-9db1-eb79f4d4f659.png)  
   
   
 2. 메뉴 화면 -> 일급 목록 확인, 검색, 입력, 급여별 계산 가능  
 
-(주급 화면)  
+![list](https://user-images.githubusercontent.com/44233657/87009596-53cdb480-c200-11ea-895b-f9d44a51fa1d.PNG)  
   
   
   
@@ -34,7 +34,7 @@
     * 주휴수당 계산하기: 시급과 주 근무 일수를 한 번에 입력하여 주휴수당만 간단히 계산
   
 2. 목록 삭제    
-    * 목록에서 &#x00D7;버튼을 눌러 행 삭제 가능  
+    * 목록에서 &#x00D7; 버튼을 눌러 행 삭제 가능  
   
   
 3. 입력 기능
