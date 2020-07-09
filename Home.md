@@ -8,7 +8,7 @@
   
 2. 메뉴 화면 -> 일급 목록 확인, 검색, 입력, 급여별 계산 가능  
 
-![list](https://user-images.githubusercontent.com/44233657/87009596-53cdb480-c200-11ea-895b-f9d44a51fa1d.PNG)  
+![list](https://user-images.githubusercontent.com/44233657/87043450-fd786a00-c22f-11ea-9db5-3f1f85ddd728.PNG)  
   
   
   
