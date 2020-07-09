@@ -22,46 +22,40 @@
   
   
 ![삭제 후](https://user-images.githubusercontent.com/44233657/87045651-16364f00-c233-11ea-8fa0-e081638a0036.png)  
-오른쪽의 삭제 &#x00D7; 버튼을 누르면 행이 삭제되고 일급 총 누적액도 65,000원이 빠진 341,500원으로 돌아옵니다.
-    
+오른쪽의 삭제 &#x00D7; 버튼을 누르면 행이 삭제되고 일급 총 누적액도 65,000원이 빠진 341,500원으로 돌아옵니다.    
+  
+  
+![검색 전](https://user-images.githubusercontent.com/44233657/87054643-54853b80-c23e-11ea-88ca-bf8867e21776.png)  
+오른쪽 상단 검색 버튼에서 년/월을 선택하면 왼쪽 상단의 년/월이 그에 맞춰 변하고 누적액은 0원이 됩니다.    
+  
+  
+![검색 후](https://user-images.githubusercontent.com/44233657/87054635-5222e180-c23e-11ea-9040-8aed5191dfc3.png)  
+검색한 년/월에 맞는 목록과 누적액이 보여집니다.
+      
      
       
-## 이번 달 목록 보기  
-![(4)](https://user-images.githubusercontent.com/44233657/83728182-2336b000-a681-11ea-87b7-5580e23b20ce.png)  
-앞서 입력한 내용이 목록의 맨 위에 추가되었음을 확인할 수 있습니다. 새로 입력된 금액이 누적 지출액에 더해져 나타납니다.
+## 일급 계산하기  
+![일급](https://user-images.githubusercontent.com/44233657/87055686-a11d4680-c23f-11ea-8168-51ca8ece4b74.PNG)  
+'일급 계산하기' 버튼을 누른 후 시급과 근무 시작 시간, 종료 시간을 각각 입력합니다.
   
   
-![(5)](https://user-images.githubusercontent.com/44233657/83729185-431aa380-a682-11ea-99e8-840a900e4881.png)  
-수정 버튼을 클릭하면 수정 양식이 나타납니다.  
-  
-  
-![(6)](https://user-images.githubusercontent.com/44233657/83726882-2761ce00-a67f-11ea-9971-63b2e96bb916.png)  
-금액 입력 칸의 '23000'을 '25000'으로 수정합니다.  
-  
-  
-![(7)](https://user-images.githubusercontent.com/44233657/83726884-292b9180-a67f-11ea-8a56-079e0a326e9c.png)  
-확인 버튼을 누르면 수정된 내용이 목록에 적용되고 누적 지출액 또한 수정됩니다.
-  
-  
-![(8)](https://user-images.githubusercontent.com/44233657/83729188-46159400-a682-11ea-8512-99c58e9c2cbb.png)  
-삭제 버튼을 누르면 목록에서 해당 행이 삭제됩니다.  
-  
-  
-![(9)](https://user-images.githubusercontent.com/44233657/83728678-a8ba6000-a681-11ea-84cb-46fd4fe45eef.png)  
-행이 삭제되고 누적 지출액도 삭제된 금액만큼 감액됩니다.    
+![일급 계산 후](https://user-images.githubusercontent.com/44233657/87057017-53a1d900-c241-11ea-9cdf-6fc0299b69e4.png)  
+'계산하기' 버튼을 클릭하면 하단에 회색 배경의 결과 화면이 나타납니다. 주간 수당과 야간 수당이 계산되어 총 일급으로 더해짐을 볼 수 있습니다.  
        
       
       
-## 월별 지출액 보기  
-![(10)](https://user-images.githubusercontent.com/44233657/83728695-ab1cba00-a681-11ea-8bc2-8cfe0c93b74d.png)  
-오른쪽 dropdown 메뉴에서 검색하고자 하는 년/월을 선택합니다. 선택한 년/월이 왼쪽 '누적 지출액' 앞에 나타나고 누적 지출액은 0 원이 됩니다.  
-  
-  
-![(11)](https://user-images.githubusercontent.com/44233657/83728714-ad7f1400-a681-11ea-9dc4-260561d1d74b.png)  
-검색 버튼을 누르면 해당 월의 지출 목록이 아래에, 계산된 누적 지출액이 왼쪽 상단에 나타납니다. 수정과 삭제가 앞에서와 동일하게 가능합니다.  
+## 주급 계산하기  
+![주급](https://user-images.githubusercontent.com/44233657/87057032-57cdf680-c241-11ea-9acc-c49f2e7f412b.png)  
+주 근무 일수까지 선택하면 주 근무 시간에 따라 기본 수당과 주휴 수당이 계산 되어 그 합이 총 주급으로 나타납니다.   
      
      
       
-## 그래프 보기  
-![(12)](https://user-images.githubusercontent.com/44233657/83726904-3183cc80-a67f-11ea-8457-0433c072a74c.png)  
-x축은 년/월, y축은 금액(원)입니다. 나의 누적 지출액 패턴을 그래프로 한 눈에 알아볼 수 있습니다.
+## 월급 계산하기  
+![월급](https://user-images.githubusercontent.com/44233657/87058003-826c7f00-c242-11ea-8ddc-43e9df30606b.png)  
+선택한 월 근무 일수를 4로 나눠 주 근무 일수를 예상하고 그에 따라 주휴 수당을 계산해 총 월급에 더해줍니다.    
+    
+    
+    
+## 주휴수당 계산하기  
+![주휴](https://user-images.githubusercontent.com/44233657/87058493-1b9b9580-c243-11ea-8582-4134e7a748f6.png)    
+주 근무 시간을 한 번에 입력하여 주휴 수당을 알아봅니다. 15시간 이상 40시간 미만, 40시간 이상에 따라 다르게 계산되어 결과를 보여줍니다.
