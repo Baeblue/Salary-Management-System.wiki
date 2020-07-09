@@ -61,3 +61,53 @@
     
             return list;
         }
+
+
+3. Using Ajax - Client  
+  
+        mounted() {
+          const _date = new Date();
+          const _curYear = _date.getFullYear();
+          const _curMonth = _date.getMonth() + 1;
+    
+          // 처음에 현재 년/월에 맞는 데이터가 들어오도록
+          this.selectedDate = {
+            year: `${_curYear}`,
+            month: `${_curMonth < 10 ? '0':''}${_curMonth}`,
+          };
+          this.getDailyWages();
+        },
+        methods: {
+          refreshRouterView() {
+            EventBus.$emit(EVENT.REFRESH_ROUTER_VIEW);
+          },
+          selectYear(selectedItem) {
+            this.selectedYear = selectedItem;
+            this.selectedDate.year = this.selectedYear;
+          },
+          selectMonth(selectedItem) {
+            this.dailyTotal = 0;   // 검색 전 월까지 선택했을 때 누적 지출액 0으로
+            this.selectedMonth = selectedItem;
+            this.selectedDate.month = this.selectedMonth;
+          },
+          getDailyWages() {
+            const requestData = {
+              year: this.selectedDate.year,
+              month: this.selectedDate.month
+            };
+    
+            // Controller의 PostMapping을 axios로 받음
+            ApiSvc.post("/list", requestData)
+              // then문에서 salary list를 받음
+              .then(res => {
+                this.salary = res.data;
+
+                // 일급 데이터만 map으로 모아 reduce로 중첩적으로 더함
+                this.dailyTotal = res.data
+                  .map(obj => obj.dailyWage)
+                  .reduce((d1, d2) => d1 + d2, 0)
+                  .toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+                console.log(res.data);
+              })
+              .catch(e => console.log(e));
+          },
