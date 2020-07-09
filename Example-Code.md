@@ -44,3 +44,19 @@
             dailyWage = timeMap.values().stream().reduce(0, Integer::sum);
             return dailyWage;
         }
+
+
+2. The method used to get the salary list - Server
+  
+        @PostMapping("/list")
+        public List<Salary> findAll(@RequestBody SelectedDate selectedDate) {
+            System.out.println("Get a List...");
+    
+            List<Salary> list = repository.findAll().stream()
+                    .filter(a -> a.filterDate().equals(selectedDate.getYear() + "-" + selectedDate.getMonth()))
+                    .collect(Collectors.toList());
+    
+            list.sort((a1, a2) -> a2.getId().compareTo(a1.getId()));
+    
+            return list;
+        }
