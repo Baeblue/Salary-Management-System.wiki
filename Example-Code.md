@@ -1,4 +1,4 @@
-# Methods involved in Account  
+# Methods involved in Salary-Management-System  
 
 1. The method for calculating daily wage - Server  
   
