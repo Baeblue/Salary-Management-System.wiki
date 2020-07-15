@@ -1,6 +1,6 @@
 # Presentation  
 
-![1](https://user-images.githubusercontent.com/44233657/87382488-053e6280-c5d2-11ea-917d-d2c5fd9d01ee.PNG)  
+![1](https://user-images.githubusercontent.com/44233657/87510515-b3b7d580-c6ae-11ea-85f9-fc2e35b050fa.PNG)  
 
 ![2](https://user-images.githubusercontent.com/44233657/87012226-f3d90d00-c203-11ea-897a-88797c6b0d01.PNG)  
 
