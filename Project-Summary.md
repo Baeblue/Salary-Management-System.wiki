@@ -2,13 +2,19 @@
 
 ![1](https://user-images.githubusercontent.com/44233657/87510515-b3b7d580-c6ae-11ea-85f9-fc2e35b050fa.PNG)  
 
-![2](https://user-images.githubusercontent.com/44233657/87012226-f3d90d00-c203-11ea-897a-88797c6b0d01.PNG)  
+![목차](https://user-images.githubusercontent.com/44233657/88891230-c4a34200-d27d-11ea-9b2a-3d29595e9503.PNG)  
 
 ![3](https://user-images.githubusercontent.com/44233657/87382494-07a0bc80-c5d2-11ea-97d3-77f386e236d7.PNG)  
 
 ![4](https://user-images.githubusercontent.com/44233657/87382499-08d1e980-c5d2-11ea-86c4-6db2cafd734d.PNG)  
 
 ![5](https://user-images.githubusercontent.com/44233657/87389137-22c6f880-c5e1-11ea-835b-c965e1f5bbf2.PNG)  
+
+![제작기간](https://user-images.githubusercontent.com/44233657/88891236-c836c900-d27d-11ea-8794-a5dba6615e54.PNG)  
+
+![구조1](https://user-images.githubusercontent.com/44233657/88891251-cd941380-d27d-11ea-8e36-fe9b708a0f8d.PNG)  
+
+![구조2](https://user-images.githubusercontent.com/44233657/88891259-d08f0400-d27d-11ea-83d0-e137c711ef2d.PNG)  
 
 ![6](https://user-images.githubusercontent.com/44233657/87029458-2a6e5200-c21b-11ea-8ce5-62014b49a1eb.PNG)  
 
